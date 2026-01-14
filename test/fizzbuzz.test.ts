@@ -9,4 +9,8 @@ describe("FizzBuzz", () => {
         expect(fizzbuzz(2)).toBe("2");
     });
 
+    it("should return 'Fizz' when input is 3", () => {
+        expect(fizzbuzz(3)).toBe("Fizz");
+    });
+
 });
